@@ -1,10 +1,12 @@
-I used minecraft forge.
+# CheatCraftMOD
 
-Items
-・Gun is shot high damage bullet
-・Paxe is destoroy blocks for 3×3
-・Sword is kill mobs with thunder,if you right clicked
+A Minecraft Forge mod that adds overpowered cheat items to the game.
 
-Warning!
-・This mod is destoroy game balance.
-・Because this mod lisence is ALL RIGHTS RESERVED,You must not unauthorized reproduction.
+## Items
+* **Gun**: Fires high-damage bullets.
+* **Paxe**: Breaks blocks in a 3x3 area.
+* **Sword**: Strikes mobs with lightning when you right-click.
+
+## Warning!
+* This mod completely breaks game balance.
+* **License**: All Rights Reserved. Unauthorized reproduction or redistribution is strictly prohibited.
