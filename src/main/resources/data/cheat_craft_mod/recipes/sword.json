@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SI ",
+    "R  ",
+    "   "
+  ],
+  "key": {
+    "S": {
+      "tag": "minecraft:swords"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "cheat_craft_mod:sword",
+    "count": 1
+  }
+}

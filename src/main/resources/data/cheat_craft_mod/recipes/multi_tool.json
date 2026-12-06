@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AP ",
+    "S  ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:axes"
+    },
+    "P": {
+      "tag": "minecraft:pickaxes"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "cheat_craft_mod:multi_tool",
+    "count": 1
+  }
+}

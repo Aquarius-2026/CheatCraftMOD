@@ -1,0 +1,14 @@
+{
+  "gun_fire": {
+    "subtitle": "subtitles.cheat_craft_mod.gun_fire",
+    "sounds": [
+      "cheat_craft_mod:item/gun_fire"
+    ]
+  },
+  "gun_reload": {
+    "subtitle": "subtitles.cheat_craft_mod.gun_reload",
+    "sounds": [
+      "cheat_craft_mod:item/gun_reload"
+    ]
+  }
+}
